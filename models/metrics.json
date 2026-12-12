@@ -1,0 +1,21 @@
+{
+  "samples": 134,
+  "class_counts": {
+    "digital_arrest": 28,
+    "legitimate": 50,
+    "phishing": 28,
+    "prize_job_scam": 28
+  },
+  "binary": {
+    "test_accuracy": 0.882,
+    "weighted_f1": 0.877,
+    "cv_accuracy_mean": 0.925,
+    "cv_accuracy_std": 0.041
+  },
+  "category": {
+    "test_accuracy": 0.971,
+    "weighted_f1": 0.97,
+    "cv_accuracy_mean": 0.933,
+    "cv_accuracy_std": 0.064
+  }
+}

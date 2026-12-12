@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Phishing Message Detector{% endblock %}
+{% block content %}
+<section class="container page-head">
+  <h1>Phishing message detector</h1>
+  <p class="lead text-muted">Paste a suspicious SMS, email or chat message. A TF-IDF + Logistic Regression model estimates whether it is phishing.</p>
+</section>
+<section class="container pb-5">
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div class="cs-card" id="analyzer" data-mode="phishing">
+        <form id="messageForm" novalidate>
+          <label for="messageInput" class="form-label fw-semibold">Message text</label>
+          <textarea id="messageInput" class="form-control cs-input" rows="9" maxlength="5000"
+                    placeholder="Example: Your bank account will be blocked today. Click the link to verify KYC..."></textarea>
+          <div class="d-flex justify-content-between small text-muted mt-1">
+            <span>Do not paste real OTPs or passwords.</span><span id="charCount">0 / 5000</span>
+          </div>
+          <div class="d-flex gap-2 mt-3">
+            <button class="btn btn-cs flex-grow-1" type="submit"><span class="btn-label">Analyse message</span></button>
+            <button class="btn btn-outline-cs" type="button" id="clearBtn">Clear</button>
+          </div>
+        </form>
+        <div class="mt-4">
+          <div class="small text-muted mb-2">Try an example:</div>
+          <div class="d-flex flex-wrap gap-2" id="samples">
+            <button type="button" class="chip chip-btn" data-text="Dear customer, your SBI account has been suspended. Verify your KYC now at bit.ly/sbi-kyc-update or it will be permanently closed.">Fake bank alert</button>
+            <button type="button" class="chip chip-btn" data-text="Your parcel was delivered to the front desk. Please collect it with your ID before 6 pm.">Normal delivery</button>
+            <button type="button" class="chip chip-btn" data-text="Congratulations! You have won Rs 25 lakh in the lucky draw. Pay Rs 5,000 processing fee to claim your prize today.">Prize offer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div id="result" aria-live="polite">
+        <div class="cs-card empty-state"><i class="bi bi-shield-check"></i><p class="mb-0">Your analysis will appear here.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="alert cs-alert mt-4 mb-0"><i class="bi bi-info-circle me-2"></i>
+    This is a statistical model trained on a small sample dataset. It can miss real scams and can flag genuine messages. When in doubt, verify with the sender through an official channel.</div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/analyzer.js') }}"></script>{% endblock %}

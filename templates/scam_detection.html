@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}AI Scam Detection{% endblock %}
+{% block content %}
+<section class="container page-head">
+  <h1>AI scam detection</h1>
+  <p class="lead text-muted">Find out which kind of scam a message resembles: phishing, digital arrest, or a prize/job/investment trap.</p>
+</section>
+<section class="container pb-4">
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div class="cs-card" id="analyzer" data-mode="scam">
+        <form id="messageForm" novalidate>
+          <label for="messageInput" class="form-label fw-semibold">Message text</label>
+          <textarea id="messageInput" class="form-control cs-input" rows="9" maxlength="5000"
+                    placeholder="Paste a call script, WhatsApp message or email..."></textarea>
+          <div class="d-flex justify-content-between small text-muted mt-1"><span>Minimum 10 characters.</span><span id="charCount">0 / 5000</span></div>
+          <div class="d-flex gap-2 mt-3">
+            <button class="btn btn-cs flex-grow-1" type="submit"><span class="btn-label">Detect scam pattern</span></button>
+            <button class="btn btn-outline-cs" type="button" id="clearBtn">Clear</button>
+          </div>
+        </form>
+        <div class="mt-4">
+          <div class="small text-muted mb-2">Try an example:</div>
+          <div class="d-flex flex-wrap gap-2" id="samples">
+            <button type="button" class="chip chip-btn" data-text="This is CBI. Your Aadhaar is linked to a money laundering case. You are under digital arrest. Do not disconnect the video call and do not tell anyone.">Digital arrest call</button>
+            <button type="button" class="chip chip-btn" data-text="Work from home and earn Rs 5,000 per day. Pay Rs 999 registration fee to start. Join our Telegram group now.">Fake job offer</button>
+            <button type="button" class="chip chip-btn" data-text="Hi, are we still on for the group study session at the library at 5 pm?">Friendly chat</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div id="result" aria-live="polite">
+        <div class="cs-card empty-state"><i class="bi bi-cpu"></i><p class="mb-0">Scam type, confidence and the words behind the decision will appear here.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container pb-5">
+  <h2 class="section-title">How the model works</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="cs-card h-100"><h3 class="h6">1. Clean the text</h3><p class="text-muted mb-0">Letters are lower-cased; links, amounts and numbers become placeholder tokens so the model learns the pattern, not the exact value.</p></div></div>
+    <div class="col-md-4"><div class="cs-card h-100"><h3 class="h6">2. TF-IDF features</h3><p class="text-muted mb-0">Words and two-word phrases are weighted by how distinctive they are. "safe account" says more than "the".</p></div></div>
+    <div class="col-md-4"><div class="cs-card h-100"><h3 class="h6">3. Logistic Regression</h3><p class="text-muted mb-0">Learned weights turn those features into class probabilities. The terms shown in each result are the ones with the largest weights.</p></div></div>
+  </div>
+  {% if metrics %}
+  <div class="cs-card mt-4">
+    <h3 class="h6">Measured performance on this project's dataset ({{ metrics.samples }} messages)</h3>
+    <div class="row g-3 mt-1">
+      <div class="col-sm-6"><div class="small text-muted">Phishing vs legitimate</div><div class="fs-5 fw-bold text-success">{{ (metrics.binary.cv_accuracy_mean * 100)|round(1) }}% <span class="small text-muted fw-normal">5-fold cross-validation</span></div></div>
+      <div class="col-sm-6"><div class="small text-muted">Scam category (4 classes)</div><div class="fs-5 fw-bold text-success">{{ (metrics.category.cv_accuracy_mean * 100)|round(1) }}% <span class="small text-muted fw-normal">5-fold cross-validation</span></div></div>
+    </div>
+    <p class="small text-muted mt-3 mb-0">These numbers come from a small, hand-written dataset and will be lower on real-world messages. Predictions are not guaranteed to be correct.</p>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/analyzer.js') }}"></script>{% endblock %}

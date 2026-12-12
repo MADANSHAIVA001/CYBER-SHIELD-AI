@@ -1,0 +1,135 @@
+text,category
+"Your OTP for login is 482913. It is valid for 10 minutes. Do not share this OTP with anyone.",legitimate
+"Rs 1,250.00 debited from A/c XX4521 on 12-Nov at Big Bazaar. Available balance Rs 18,430. If not you, call the number on the back of your card.",legitimate
+"Hi, are we still meeting for the project discussion at 5 pm in the library?",legitimate
+"Your order #45231 has been shipped and will arrive by Friday. Track it in the app.",legitimate
+"Reminder: your dental appointment is tomorrow at 10:30 AM. Reply C to confirm.",legitimate
+"Dear students, the internal exam timetable has been uploaded on the college portal. Please check the notice board.",legitimate
+"Thanks for your payment of Rs 499 towards your electricity bill. Your receipt has been emailed.",legitimate
+"Mom, I reached the hostel safely. Will call you after dinner.",legitimate
+"Your monthly account statement is ready. Log in to the official mobile app to view it.",legitimate
+"Team standup moved to 11 am today. Please update your tasks on the board before the call.",legitimate
+"Happy birthday! Hope you have an amazing day. Let's catch up this weekend.",legitimate
+"Your train ticket PNR 2451 is confirmed. Coach S4, seat 32. Wishing you a pleasant journey.",legitimate
+"Assignment submission deadline is extended to Monday evening. Upload the PDF on the classroom page.",legitimate
+"Your cab is arriving in 3 minutes. Driver name Ramesh, vehicle ending 4455.",legitimate
+"Credit of Rs 25,000 received in your account from salary on 30 Nov. Thank you for banking with us.",legitimate
+"Library notice: the book you reserved is available for pickup until Thursday.",legitimate
+"Can you send me the lecture notes for yesterday's AI class? I missed the session.",legitimate
+"Your internet bill for November is Rs 799 and is due on 5 December. Pay through the official app or website.",legitimate
+"Your package was delivered to the front desk. Please collect it with your ID.",legitimate
+"Meeting invite: Project review on Wednesday at 3 pm, conference room B.",legitimate
+"Your prescription refill is ready for pickup at the pharmacy counter.",legitimate
+"Welcome to the coding club! Our first workshop on Python is this Saturday at 10 am in Lab 2.",legitimate
+"Reminder from the college: fee payment last date is 30 December. Pay only through the official college portal.",legitimate
+"Dinner at 8 tonight? I booked a table for four near the station.",legitimate
+"Your flight 6E 204 departs at 18:45 from Terminal 2. Web check-in is now open.",legitimate
+"We have received your application for the internship. Our team will contact you within two weeks.",legitimate
+"Security alert: a new login to your account was detected from a new device. If this was you, no action is needed.",legitimate
+"Your subscription renews on 1 December for Rs 199. Manage it anytime in your account settings.",legitimate
+"URGENT: Your bank account will be blocked today. Click http://secure-bank-verify.xyz/login to update your KYC immediately.",phishing
+"Dear customer, your SBI account has been suspended. Verify your details now at bit.ly/sbi-kyc-update to avoid permanent closure.",phishing
+"Your PAN card is not linked with Aadhaar. Update now using this link or your account will be deactivated in 24 hours.",phishing
+"We detected unusual activity on your PayPal account. Confirm your password and card details here: http://paypal-secure-login.top",phishing
+"Your Netflix payment failed. Update your billing information within 12 hours at www.netflix-billing-help.com or your account will be cancelled.",phishing
+"Income Tax Department: You have a pending refund of Rs 15,490. Submit your bank details at http://incometax-refund.info to receive it.",phishing
+"Your electricity will be disconnected tonight at 9:30 pm because of unpaid bill. Call the officer on 98XXXXXX10 immediately.",phishing
+"Dear user, your debit card has been blocked. Enter your card number, CVV and OTP at the link to unblock it.",phishing
+"Amazon: Your order could not be delivered. Pay Rs 49 customs fee at http://amzn-delivery-pay.xyz to reschedule.",phishing
+"Your UPI account is restricted. Click the link and enter your UPI PIN to restore access.",phishing
+"Security alert! Your Gmail password expires today. Click here to keep the same password: http://google-account-verify.top",phishing
+"Your SIM will be deactivated in 2 hours due to incomplete KYC. Share the OTP you receive to complete verification.",phishing
+"Dear customer, a refund of Rs 3,200 is pending for your credit card. Login at the link to claim and confirm your CVV.",phishing
+"India Post: Your parcel is held at the depot due to incorrect address. Update address and pay Rs 25 at http://indiapost-redelivery.xyz",phishing
+"Your Instagram account violated copyright rules. Verify your identity at the link within 24 hours or it will be deleted.",phishing
+"Final notice: your HDFC net banking will be suspended. Update PAN and mobile number now by clicking this link.",phishing
+"Your Aadhaar will be blocked tonight. Click to verify your Aadhaar number and OTP immediately.",phishing
+"Congrats, your credit limit has been increased. Login with your internet banking user ID and password to activate it.",phishing
+"Dear employee, HR has shared your salary revision letter. Sign in with your email password to view the document.",phishing
+"Alert: Your Microsoft account has been compromised. Call our support team and share the remote access code to secure it.",phishing
+"Your fastag wallet balance is low. Recharge now through this link otherwise your tag will be blacklisted.",phishing
+"Your Paytm KYC has expired and your wallet is frozen. Submit KYC documents on the link to unfreeze.",phishing
+"Your Apple ID has been locked for security reasons. Verify now at http://appleid-unlock-support.top to restore access.",phishing
+"Dear customer your electricity connection KYC is pending. Download this APK file to update details immediately.",phishing
+"WhatsApp Gold: Your account will be suspended. Click the link to upgrade to the premium version for free.",phishing
+"Your bank has sent a payment request. Open the link and scan the QR code to receive Rs 5,000 refund.",phishing
+"Gas subsidy pending. Confirm your bank account number and ATM PIN at the link to receive Rs 2,500.",phishing
+"Dear taxpayer, your GST registration will be cancelled. Log in at the link provided and update your credentials today.",phishing
+"This is Inspector Sharma from Mumbai Cyber Crime Branch. A parcel in your name containing illegal drugs was seized. You are under digital arrest. Stay on this video call.",digital_arrest
+"I am calling from CBI. Your Aadhaar is linked to a money laundering case. Do not disconnect the video call or tell anyone, or you will be arrested.",digital_arrest
+"TRAI notice: Your mobile number is involved in illegal activities and will be disconnected. Connect to the police officer on Skype for verification.",digital_arrest
+"Customs department: a FedEx parcel with fake passports and MDMA has been found under your name. Transfer Rs 80,000 to the RBI safe account for verification.",digital_arrest
+"You are under digital arrest until investigation completes. Keep your camera on and do not leave the room. Do not inform family members.",digital_arrest
+"Narcotics Control Bureau has issued an arrest warrant against you. To clear your name, deposit the money in the government verification account.",digital_arrest
+"Supreme Court order has been issued against your Aadhaar number. Join the video call with the senior officer immediately or police will reach your home.",digital_arrest
+"Your bank accounts are being used for money laundering. Transfer all your funds to the RBI secure account for verification, the amount will be returned after inquiry.",digital_arrest
+"I am Officer Rajesh from Enforcement Directorate. A case has been registered against you. You must stay on WhatsApp video call and cooperate with the investigation.",digital_arrest
+"A courier shipped from your name to Taiwan contains illegal items. Cyber police will take legal action unless you speak to the officer now.",digital_arrest
+"Your SIM card was used to send obscene messages and a FIR is registered. Press 1 to talk to the cyber crime officer to avoid arrest.",digital_arrest
+"This is the Delhi police. You are being placed under digital arrest and cannot contact anyone. Pay the bail amount online to be released.",digital_arrest
+"We have your Aadhaar details in a human trafficking case. Cooperate with the CBI officer on video call and keep this matter confidential.",digital_arrest
+"To prove your innocence, you must share your bank statements and transfer funds to the supervision account, which will be refunded after investigation.",digital_arrest
+"Mumbai Police Crime Branch: Your identity was used for terror funding. Stay on the call. Do not disconnect. You will be given a verification code.",digital_arrest
+"Your mobile number will be blocked within two hours by TRAI as complaints were received. Talk to the police officer to resolve the case.",digital_arrest
+"An FIR has been filed against you for illegal parcel. Show your face on camera, send your Aadhaar and PAN, and follow all instructions of the officer.",digital_arrest
+"You are accused in a serious case. Do not speak to anyone, not even your family. A senior CBI officer will take your statement on video call.",digital_arrest
+"Customs has seized a parcel with your name and phone number. Pay the clearance penalty immediately to the officer to close the case.",digital_arrest
+"RBI and Cyber Cell have frozen your accounts for suspicious transactions. Transfer your savings to the safe custody account for verification.",digital_arrest
+"A court summons has been issued against you. A police officer will be on video call, do not disconnect or you will be arrested immediately.",digital_arrest
+"This is an official notice from the Ministry of Home Affairs. Your Aadhaar has been used in illegal activities. Contact the officer on WhatsApp now.",digital_arrest
+"Please do not end the video call. You are under surveillance and under investigation for money laundering. Share your OTP for account verification.",digital_arrest
+"Your bank account is linked to a hawala racket. Pay the security deposit to prove innocence, otherwise you will be taken into custody.",digital_arrest
+"Officer Verma from Cyber Crime here. Your phone number is linked to drug trafficking. Do not tell anyone and stay available on video call for 24 hours.",digital_arrest
+"Dear citizen, a Look Out Circular is issued in your name. Pay the penalty through the verification link to avoid arrest at the airport.",digital_arrest
+"We are the CBI. Your son has been arrested in a case. Send money immediately for bail and do not inform anyone.",digital_arrest
+"Customs officer on line: illegal items found in your parcel. Show your Aadhaar on video and transfer the fine amount for case closure.",digital_arrest
+"Congratulations! You have won a lottery of Rs 25 lakh in the KBC lucky draw. Pay Rs 5,000 processing fee to claim your prize.",prize_job_scam
+"Work from home and earn Rs 5,000 per day by liking YouTube videos. Join our Telegram group now.",prize_job_scam
+"Part-time job offer: Earn Rs 3,000 daily with just 1 hour work. Send your name on WhatsApp to start.",prize_job_scam
+"You are selected for a government job. Pay Rs 2,500 registration fee to confirm your appointment letter.",prize_job_scam
+"Dear winner, you have been selected for a free iPhone 15. Pay the delivery charge of Rs 999 to receive it.",prize_job_scam
+"Invest Rs 10,000 and get Rs 50,000 in 7 days. Guaranteed returns with our crypto trading experts.",prize_job_scam
+"Hello, I am a recruiter from Amazon. Complete simple tasks, get paid per task. Deposit Rs 1,000 first to unlock higher commission.",prize_job_scam
+"Your mobile number has won 1 crore in the international lucky draw. Contact our agent and pay the tax to release the money.",prize_job_scam
+"Earn money from home by typing. No experience required. Pay Rs 1,500 for training material and get daily payout.",prize_job_scam
+"Congratulations, you have been chosen for a cashback of Rs 10,000. Pay Rs 300 as service charge to receive it in your account.",prize_job_scam
+"Join our trading group. Our expert gives 100% sure tips. Double your money in a week. Limited slots, pay membership fee today.",prize_job_scam
+"Overseas job vacancy in Dubai. Salary 2 lakh per month. Visa processing fee Rs 20,000 to be paid in advance.",prize_job_scam
+"You won a free vacation to Goa for two. To claim your prize pay the booking tax of Rs 3,500 today.",prize_job_scam
+"Rate products online and earn Rs 800 per review. Send Rs 500 refundable security deposit to activate your account.",prize_job_scam
+"Dear user, an unknown relative has left you an inheritance of 5 million dollars. Contact the lawyer and pay the legal fee to receive it.",prize_job_scam
+"Hiring data entry operators for work from home. Salary 40,000 per month. Registration fee of Rs 1,200 required to start.",prize_job_scam
+"Lucky customer! You have been selected to get a free gift voucher worth Rs 5,000. Pay a small shipping fee to claim.",prize_job_scam
+"Buy this coin now and become a millionaire in 30 days. Our guaranteed profit scheme has 500 percent returns. Join immediately.",prize_job_scam
+"Task based job: Complete 3 tasks and earn Rs 1,500 instantly. Add more money to your wallet to unlock the next task.",prize_job_scam
+"Your WhatsApp number won a car in the annual lucky draw. Send Rs 10,000 as document verification fee to claim.",prize_job_scam
+"We offer instant loans without documents. Pay processing fee Rs 2,000 in advance and receive Rs 2 lakh in 5 minutes.",prize_job_scam
+"Join our online lottery club and win daily prizes. Deposit Rs 500 now and get 10x bonus.",prize_job_scam
+"Earn passive income by sharing links. No investment needed except Rs 999 starter kit. Get rich quick.",prize_job_scam
+"Dear candidate, you cleared the interview at a top MNC without attending any test. Pay Rs 7,500 for ID card and uniform to receive joining letter.",prize_job_scam
+"Make Rs 20,000 a week by booking hotel reviews. Join the VIP group and make an initial deposit to start earning.",prize_job_scam
+"Special offer: win a gold coin for every recharge. Spin the wheel and pay the claim fee to get your prize.",prize_job_scam
+"Sell your old coins and notes for lakhs. Pay the registration fee to list your coins with international buyers.",prize_job_scam
+"Get a guaranteed government scholarship of Rs 50,000. Send Rs 600 as application fee through UPI to this number.",prize_job_scam
+"Your account was credited with Rs 4,200 on 18-Nov. Available balance is Rs 21,560. Thank you for banking with us.",legitimate
+"Use 739201 as your one time password for the transaction. Never share your OTP with anyone, including bank staff.",legitimate
+"Your credit card statement for October is generated. Minimum due Rs 500, due date 15 November. Pay via the official app.",legitimate
+"Please verify your email address by opening the app settings. This is a routine step after changing your phone.",legitimate
+"Your KYC is up to date. No further action is required. Visit your nearest branch if you have any questions.",legitimate
+"Urgent: the lab session is shifted to Block C because of maintenance. Please inform your classmates.",legitimate
+"Hi, this is Priya from the placement cell. The company visit is on Friday at 9 am. Please carry your college ID.",legitimate
+"Your Amazon order has been delivered. Rate your purchase in the app when you get a chance.",legitimate
+"Netflix: your plan has been renewed for Rs 199. Manage your plan anytime from account settings.",legitimate
+"Your electricity bill of Rs 1,120 has been paid successfully. Thank you for using the official app.",legitimate
+"The police verification form for hostel admission is available at the warden office. Please submit it by next week.",legitimate
+"Your Aadhaar enrolment update request has been received. You can track the status on the official website.",legitimate
+"Alert from your bank: we will never ask for your PIN, password or OTP on call or SMS. Stay safe.",legitimate
+"Your parcel will be delivered today between 2 pm and 6 pm. Please keep your phone available for the delivery partner.",legitimate
+"Your income tax return has been processed. Refund, if any, will be credited to your pre validated bank account.",legitimate
+"Congratulations on completing the Python course! Your certificate is attached to this email.",legitimate
+"Please call me when you are free. I want to discuss the video call schedule for the group presentation.",legitimate
+"Your mobile recharge of Rs 299 was successful. Validity 28 days with 1.5 GB per day.",legitimate
+"Your exam hall ticket is now available. Download it from the university portal and carry a printed copy.",legitimate
+"The bank will be closed on Sunday for the holiday. Online services will remain available as usual.",legitimate
+"Your cheque book request has been accepted and will be delivered to your registered address in 5 working days.",legitimate
+"Interview scheduled for Thursday at 11 am. Please bring a copy of your resume and one photo ID. There is no fee for the interview.",legitimate

@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}Digital Arrest Scam Awareness{% endblock %}
+{% block content %}
+<section class="container page-head">
+  <h1>Digital arrest scams</h1>
+  <p class="lead text-muted">A fraud in which criminals pretend to be police or government officers, claim you are "under digital arrest", and pressure you into paying.</p>
+</section>
+
+<section class="container pb-4">
+  <div class="cs-card callout-danger">
+    <h2 class="h5"><i class="bi bi-x-octagon-fill text-danger me-2"></i>The one fact to remember</h2>
+    <p class="mb-0">"Digital arrest" is not a legal procedure in India. No police, CBI, ED, customs or court official will arrest you over a phone or video call,
+      ask you to stay on camera, or ask you to move money to a "safe" or "verification" account.</p>
+  </div>
+</section>
+
+<section class="container pb-4">
+  <h2 class="section-title">How the scam usually unfolds</h2>
+  <div class="row g-3">
+    <div class="col-md-6 col-lg-3"><div class="cs-card h-100 step"><h3 class="h6">1. The hook</h3><p class="text-muted mb-0">A call or message says a parcel in your name has drugs or fake passports, or that your SIM/Aadhaar is linked to a crime. Often an automated voice starts it.</p></div></div>
+    <div class="col-md-6 col-lg-3"><div class="cs-card h-100 step"><h3 class="h6">2. The "officer"</h3><p class="text-muted mb-0">You are transferred to a fake police or CBI officer, often on Skype or WhatsApp video, wearing a uniform in front of a fake police-station backdrop.</p></div></div>
+    <div class="col-md-6 col-lg-3"><div class="cs-card h-100 step"><h3 class="h6">3. The isolation</h3><p class="text-muted mb-0">You are told you are under "digital arrest", must stay on camera, and must not tell family or leave the room.</p></div></div>
+    <div class="col-md-6 col-lg-3"><div class="cs-card h-100 step"><h3 class="h6">4. The payment</h3><p class="text-muted mb-0">You are told to move money to a "RBI safe account" or pay a "fine" or "bail" to prove innocence. The money goes to the criminals.</p></div></div>
+  </div>
+</section>
+
+<section class="container pb-4">
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div class="cs-card h-100">
+        <h2 class="h5"><i class="bi bi-flag-fill text-warning me-2"></i>Warning signs</h2>
+        <ul class="plain-list">
+          <li>Claims to be from CBI, police, ED, NCB, customs, TRAI or RBI and contacts you out of the blue.</li>
+          <li>Says you are "under digital arrest" or must "stay on the video call".</li>
+          <li>Tells you to keep the matter secret from family, friends or the bank.</li>
+          <li>Threatens arrest, account freezing or SIM disconnection within hours.</li>
+          <li>Asks you to transfer money for "verification", "bail" or a "safe account".</li>
+          <li>Asks for Aadhaar, PAN, bank statements, OTPs or a screen-share.</li>
+          <li>Sends official-looking letters, ID cards or "FIR" documents on WhatsApp.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="cs-card h-100">
+        <h2 class="h5"><i class="bi bi-shield-fill-check text-success me-2"></i>How to protect yourself</h2>
+        <ul class="plain-list">
+          <li><b>Hang up.</b> You lose nothing by ending the call.</li>
+          <li>Real agencies serve notices in writing through official channels, not through video calls.</li>
+          <li>Never transfer money to prove innocence. No genuine process works this way.</li>
+          <li>Speak to a family member or friend immediately, even if told not to.</li>
+          <li>Do not share Aadhaar, PAN, bank details, OTPs or allow screen sharing.</li>
+          <li>Call the agency on its official published number to check, never the number given by the caller.</li>
+          <li>Help older relatives: tell them about this scam before it happens.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container pb-5" id="report-india">
+  <div class="cs-card emergency">
+    <h2 class="h5"><i class="bi bi-telephone-fill text-success me-2"></i>Emergency reporting in India</h2>
+    <div class="row g-3 mt-1">
+      <div class="col-md-4"><div class="contact"><div class="contact-num">1930</div><div class="text-muted small">National Cyber Crime Helpline. Call immediately after a financial fraud so the money can be traced and frozen.</div></div></div>
+      <div class="col-md-4"><div class="contact"><div class="contact-num contact-link">cybercrime.gov.in</div><div class="text-muted small">National Cyber Crime Reporting Portal. File a complaint for any cyber fraud, including anonymous reporting for some categories.</div></div></div>
+      <div class="col-md-4"><div class="contact"><div class="contact-num">112</div><div class="text-muted small">Emergency number for immediate danger or if you feel threatened.</div></div></div>
+    </div>
+    <ol class="mt-4 mb-2 text-muted">
+      <li>Stop all contact and do not send more money.</li>
+      <li>Call <b class="text-white">1930</b> and note the complaint number.</li>
+      <li>Call your bank to block cards, UPI and net banking.</li>
+      <li>Save screenshots, numbers, UPI IDs and transaction IDs as evidence.</li>
+      <li>File a complaint at cybercrime.gov.in and, if needed, at your local police station.</li>
+    </ol>
+    <p class="small text-muted mb-0">Contact details can change. Always confirm them on official government websites. You can also use the <a href="{{ url_for('report_page') }}">anonymous report form</a> in this project to describe a scam for awareness (it does not replace an official complaint).</p>
+  </div>
+  <div class="d-flex flex-wrap gap-2 mt-4">
+    <a href="{{ url_for('scam_page') }}" class="btn btn-cs">Test a suspicious message</a>
+    <a href="{{ url_for('quiz_page') }}" class="btn btn-outline-cs">Take the quiz</a>
+  </div>
+</section>
+{% endblock %}

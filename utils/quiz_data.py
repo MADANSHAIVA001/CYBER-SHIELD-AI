@@ -1,0 +1,51 @@
+"""Quiz questions. `answer` is the index of the correct option."""
+
+QUESTIONS = [
+    {"id": 1, "question": "A caller says they are from the CBI and that you are under 'digital arrest'. What should you do?",
+     "options": ["Stay on the video call and follow instructions", "Hang up, do not pay anything and call 1930 / report at cybercrime.gov.in",
+                 "Transfer money to prove your innocence", "Share your Aadhaar so they can verify you"],
+     "answer": 1,
+     "explanation": "'Digital arrest' does not exist in Indian law. Real agencies do not arrest people over video calls or ask for money. Disconnect and report."},
+    {"id": 2, "question": "Which of these is the biggest red flag in an SMS from your 'bank'?",
+     "options": ["It mentions your name", "It arrives during the daytime", "It urges you to click a link within 2 hours or your account will be blocked",
+                 "It contains the bank's logo"],
+     "answer": 2,
+     "explanation": "Artificial urgency plus a link is the classic phishing pattern. Banks do not threaten instant blocking through random links."},
+    {"id": 3, "question": "Who is allowed to ask for your OTP?",
+     "options": ["Bank staff on a verification call", "Delivery agents", "Nobody - an OTP is for your use only", "Police officers"],
+     "answer": 2,
+     "explanation": "An OTP authorises a transaction or login. No genuine organisation will ask you to read it out."},
+    {"id": 4, "question": "Which URL is most likely to be a fake SBI login page?",
+     "options": ["https://www.onlinesbi.sbi", "https://sbi.co.in", "http://sbi-kyc-update.secure-login.xyz/verify", "https://retail.onlinesbi.sbi"],
+     "answer": 2,
+     "explanation": "The real domain is the part right before the ending. Here it is 'secure-login.xyz'; 'sbi' is only decoration. It also uses HTTP and a risky ending."},
+    {"id": 5, "question": "A scammer tells you to 'move your money to the RBI safe account for verification'. This is:",
+     "options": ["A normal RBI procedure", "A scam - RBI never asks citizens to move money to a 'safe account'", "Only valid after 6 pm", "Fine if the amount is small"],
+     "answer": 1,
+     "explanation": "No regulator or police department asks individuals to transfer money for 'verification'. The money goes straight to the criminals."},
+    {"id": 6, "question": "You get a message: 'You won Rs 25 lakh! Pay Rs 5,000 processing fee to claim.' What does this show?",
+     "options": ["Advance-fee fraud", "A genuine lottery", "A bank refund", "A government subsidy"],
+     "answer": 0,
+     "explanation": "Real prizes never require you to pay a fee first. Advance-fee fraud promises a big reward in exchange for small upfront payments."},
+    {"id": 7, "question": "What is the safest way to check a link in a suspicious message?",
+     "options": ["Open it on a spare device", "Click it and look quickly", "Do not click it; type the official site address yourself or use the official app", "Forward it to friends to ask"],
+     "answer": 2,
+     "explanation": "Some malicious pages work the moment they load. The safest choice is never to open the link at all."},
+    {"id": 8, "question": "A scammer says 'do not tell anyone about this call'. Why do they say this?",
+     "options": ["Because the case is confidential by law", "To stop you from getting advice from someone who would recognise the scam", "To protect your privacy", "Because it speeds up the process"],
+     "answer": 1,
+     "explanation": "Isolation is a core manipulation tactic. Talking to family or a friend is often enough to break the spell."},
+    {"id": 9, "question": "You have already sent money to a scammer. What is the most urgent step?",
+     "options": ["Wait to see if they refund it", "Call 1930 immediately and inform your bank", "Delete the chat to avoid embarrassment", "Post about it on social media first"],
+     "answer": 1,
+     "explanation": "Speed matters. Reporting within the first hours (the 'golden hour') gives the best chance of freezing the money."},
+    {"id": 10, "question": "Which is a strong password practice?",
+     "options": ["Reusing one strong password everywhere", "Using your birth date", "Using a unique passphrase per account with two-factor authentication", "Sharing it with a trusted friend as backup"],
+     "answer": 2,
+     "explanation": "Unique passwords limit the damage of a leak, and two-factor authentication blocks most account takeovers."},
+]
+
+
+def public_questions():
+    """Questions without the answers, safe to send to the browser."""
+    return [{"id": q["id"], "question": q["question"], "options": q["options"]} for q in QUESTIONS]
